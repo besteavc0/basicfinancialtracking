@@ -1,0 +1,6 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory `/Users/beste/Desktop/financetracker'
+make: Leaving directory `/Users/beste/Desktop/financetracker'
+ 
+make: *** No targets specified and no makefile found.  Stop.
+
