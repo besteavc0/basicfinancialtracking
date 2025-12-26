@@ -1,7 +1,8 @@
-bin/
 build/
+bin/
 .DS_Store
 .vscode/
 *.o
 *.exe
 FinanceTracker
+data/records.csv
